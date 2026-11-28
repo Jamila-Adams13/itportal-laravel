@@ -1,0 +1,547 @@
+/*
+    #03045e
+    #0077b6
+    #00b4d8 
+    #90e0ef, 
+    #caf0f8
+
+*/
+/*
+=========================
+HTML
+=========================
+*/
+html{
+    scroll-behavior:smooth;
+   background-color:#caf0f8;
+}
+body{
+    margin: 0;
+}
+
+/*
+=========================
+LOGO
+=========================
+*/
+.logo{
+
+    display:flex;
+    align-items:center;
+    gap:15px;
+    background-color: #0077b6
+
+}
+
+.logo img{
+
+    width:70px;
+
+}
+
+.logo h2{
+    
+
+    font-size:32px;
+    color:  #caf0f8;
+
+}
+/*
+=========================
+ Navigation Bar
+=========================
+*/
+.nav {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background-color: #03045e;
+  
+}
+
+.nav li {
+  float: left;
+}
+
+.nav li a {
+  display: block;
+  color: #caf0f8;
+  text-align: center;
+  padding: 14px 16px;
+  text-decoration: none;
+}
+
+.nav li a:hover {
+  background-color:#00b4d8;
+    color: navy;
+}
+
+/*
+=========================
+ Navigation Bar
+=========================
+*/
+section{
+
+    padding:80px 8%;
+
+}
+
+section h2{
+
+    text-align:center;
+
+    margin-bottom:40px;
+
+    color:#0077b6;
+
+    font-size:38px;
+}
+.hero{
+   margin: 0;
+    padding:0 0 15px;
+    text-align: center;
+    
+    
+}
+    
+    
+
+.hero img{
+    display: block;
+    height: 300px;
+    width: 100%;
+    object-fit: cover;
+   
+}
+.hero h2{
+    font-size: 32px;
+    color: #03045e;
+    margin: 20px 15px 10px;
+}
+.hero p {
+    max-width: 750%;
+    margin: 0 auto;
+    font-size: 15px;
+    line-height: 1.6;
+    
+}
+
+.courses-staff{
+
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:30px;
+    border-radius: 4px;
+    padding: 20px 8% 40px
+
+}
+.card img{
+    height: 220px;
+    width: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.card{
+
+    background:white;
+    padding:35px;
+    border-radius:15px;
+    transition:.3s;
+    
+
+}
+
+.card:hover{
+
+    transform:translateY(-10px);
+
+}
+
+.card h2{
+
+    margin-bottom:20px;
+
+}
+/* Stack the cards when the screen is 700px wide or smaller. */
+@media (max-width: 700px) {
+    .courses-staff {
+        grid-template-columns: 1fr;
+    }
+}
+
+.card{
+    padding: 20px;
+}
+.btn{
+  
+  background-color: #0077b6 ;
+  border: none;
+  border-radius: 8px;
+  color: white;
+  padding: 10px;
+  text-align: center;
+  text-decoration: none;
+  cursor: pointer;
+ font-size:16px;
+} 
+
+
+/*
+=========================
+Staff
+=========================
+*/
+/* Arrange the staff cards in columns. */
+.staff-directory {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 25px;
+    padding: 30px;
+}
+
+/* Place the page heading above all columns. */
+.staff-directory > h1 {
+    grid-column: 1 / -1;
+    text-align: center;
+    color: #03045e;
+}
+
+/* Style each staff member's card. */
+.staff-card {
+    padding: 20px;
+    background-color: white;
+    border: 1px solid #90e0ef;
+    border-radius: 12px;
+    text-align: center;
+    overflow-wrap: anywhere;
+}
+
+/* Keep the staff photos the same size. */
+.staff-card img {
+    display: block;
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-top: 15px;
+}
+
+/* Emphasize the staff member's name. */
+.staff-card p:first-child {
+    font-size: 22px;
+    font-weight: bold;
+    color: #03045e;
+}
+
+.staff-card a {
+    color: #0077b6;
+}
+
+.staff-card a:hover {
+    color: #03045e;
+}
+
+/* Use two columns on medium screens. */
+@media (max-width: 900px) {
+    .staff-directory {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+/* Use one column on small screens. */
+@media (max-width: 600px) {
+    .staff-directory {
+        grid-template-columns: 1fr;
+        padding: 15px;
+    }
+}
+
+/* Form container */
+.contact {
+    max-width: 600px;
+    margin: 30px auto;
+    padding: 25px;
+    background-color: white;
+    border: 1px solid #90e0ef;
+    border-radius: 12px;
+}
+
+/* Place labels above their fields */
+.contact label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+    color: #03045e;
+}
+
+/* Style text fields and the message box */
+.contact input,
+.contact textarea {
+    box-sizing: border-box;
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #0077b6;
+    border-radius: 5px;
+    font: inherit;
+}
+
+/* Allow the message box to grow vertically */
+.contact textarea {
+    min-height: 150px;
+    resize: vertical;
+}
+
+/* Highlight the selected field */
+.contact input:focus,
+.contact textarea:focus {
+    outline: 3px solid #90e0ef;
+    outline-offset: 2px;
+}
+
+/* Display validation errors below each field */
+.contact span {
+    display: block;
+    margin-top: 5px;
+    color: firebrick;
+}
+
+/* Submit button */
+.contact button {
+    padding: 12px 20px;
+    border: none;
+    border-radius: 5px;
+    background-color: #03045e;
+    color: white;
+    font: inherit;
+    cursor: pointer;
+}
+
+.contact button:hover {
+    background-color: #0077b6;
+}
+
+/* Keep the form inside smaller screens */
+@media (max-width: 700px) {
+    .contact {
+        margin: 20px 15px;
+        padding: 20px;
+    }
+}
+
+/*
+=========================
+ ADMISSION
+=========================
+
+*/
+.undergrad-card {
+  
+    width: 90%;
+    margin: auto;
+     padding: 20px;
+    background-color: white;
+    border: 1px solid #90e0ef;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 4px 20px lightgray;
+}
+    /* Make the heading smaller and keep it centred. */
+.undergrad-card h2 {
+    font-size: 26px;
+    margin-bottom: 20px;
+}
+
+/* Align the requirements for easier reading. */
+.undergrad-card p {
+    text-align: left;
+    line-height: 1.7;
+}
+/*
+=========================
+ ADMIN PAGE
+=========================
+*/
+*{
+    margin: 0;
+    padding: 0;
+    text-decoration: none;
+    list-style: none;
+    box-sizing: border-box; 
+    font-family: sans-serif
+}   
+.wrapper{
+    display:flex;
+     position: relative;
+}
+    
+.wrapper  .sidebar{
+    background: #0077b6;
+    width: 200px;
+    height: 100%;
+    position: fixed;
+    padding: 30px 0;
+    
+}  
+.wrapper  .sidebar h2{
+    color: white;  
+    margin-bottom: 30px;
+    text-transform: uppercase;
+    font-size: 20px;
+    text-align: center;
+}
+.wrapper  .sidebar ul li{
+    padding: 18px;
+}
+.wrapper  .sidebar ul li a{
+    color: white;
+    padding: 16px;
+}
+.wrapper  .sidebar ul li a:hover
+{
+    color: #caf0f8;
+    
+}
+    
+.wrapper  .sidebar ul li :hover{
+    background-color: #00b4d8
+}
+.header{
+    margin-left: 200px;
+    width: 100%; 
+}
+.header .admin-header{
+    background: black;
+    padding: 15px;
+    width: 100%;
+    height: 70px;
+}
+.header .admin-header a{
+    float: right;
+    background: skyblue;
+    border-radius: 15px;
+}
+.info{
+    margin: 70px;
+    padding: 10px;  
+}
+
+/*
+=========================
+ LOGIN PAGE
+=========================
+*/
+
+div .login {
+    background-color:#0077b6;
+    width: 500px;
+}
+/*
+=========================
+ Course table
+=========================
+*/
+table{
+    width: 100%;
+}
+
+
+/*
+=========================
+ Footer
+=========================
+*/
+
+.footer {
+  
+  background-color:#0077b6;
+  padding: 8px;
+  text-align: center;
+    position: fixed;
+
+}
+.footer a{
+    color:#caf0f8;
+}
+
+
+/* Courses page heading */
+h1 {
+    margin: 30px 20px;
+    color: #17324d;
+    text-align: center;
+    font-family: Arial, sans-serif;
+}
+
+/* Table container */
+.table {
+    width: 90%;
+    max-width: 1100px;
+    margin: 30px auto 50px;
+    overflow-x: auto;
+    background: white;
+    border-radius: 8px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.1);
+}
+
+/* Course table */
+.table table {
+    width: 100%;
+    border-collapse: collapse;
+    font-family: Arial, sans-serif;
+}
+
+/* Table headings */
+.table th {
+    padding: 18px;
+    background: #0077b6;
+    color: white;
+    text-align: left;
+}
+
+/* Table cells */
+.table td {
+    padding: 16px 18px;
+    color: #17324d;
+    border-bottom: 1px solid #dce5ed;
+}
+
+/* Alternate row colours */
+.table tbody tr:nth-child(even) {
+    background: #f1f7fb;
+}
+
+/* Highlight the row under the pointer */
+.table tbody tr:hover {
+    background: #e2f0fa;
+}
+
+/* Course details link */
+.table td a {
+    display: inline-block;
+    padding: 10px 14px;
+    background: #0077b6;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+/* Link hover and keyboard focus */
+.table td a:hover,
+.table td a:focus-visible {
+    background: #005b8e;
+}
+
+/* Adjust spacing for smaller screens */
+@media (max-width: 600px) {
+    .table {
+        width: 95%;
+    }
+
+    .table th,
+    .table td {
+        padding: 12px;
+    }
+}

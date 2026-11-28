@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="{{ str_replace('_', '-', app()-> getLocale()) }}">
+    <head>
+        <meta charset = "UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>@yield ("title", "Home") | UCC IT Portal</title>
+        <link rel="stylesheet" href="{{ asset('css/stylesheet.css') }}">
+    </head>
+    <body>
+        <header class="site-header">
+            <div class= "logo">
+                <img src="{{ asset('images/logo.jpg') }}" alt="Logo">
+                <h2>Department of Information Technology</h2>
+            </div>
+            
+            <nav id ="site-nav" class="nav" aria-label="Main">
+                <ul>
+                    <li>
+                        <a href="{{ route("home") }}" @class(["active" => request()->routeIs("home")])>Home</a>
+                    </li>
+                </ul>
+            </nav>
+        </header>
+        
+        <main id="main">
+            @yield("content")
+        </main>
+        
+        <footer class="footer">
+            <p>&copy; {{ date('Y') }} UCC Department of Information Technology. All rights reserved.</p>
+        </footer>
+        
+        <script src="{{ asset('js/app.js') }}" defer></script>
+    </body>
+</html>

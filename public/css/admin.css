@@ -1,0 +1,102 @@
+/* General page appearance */
+body {
+    margin: 0;
+    background: #f4f7fa;
+    color: #17324d;
+    font-family: Arial, sans-serif;
+}
+
+/* White box containing the main page content */
+.admin-main {
+    max-width: 1050px;
+    margin: 30px auto;
+    padding: 28px;
+    background: white;
+    border-radius: 8px;
+}
+
+/* Admin navigation menu */
+.admin-nav {
+    display: flex;
+    gap: 22px;
+    align-items: center;
+    flex-wrap: wrap;
+    padding: 18px;
+    background: #dcecf5;
+}
+
+/* Push the logout form towards the right */
+.admin-nav form {
+    margin-left: auto;
+}
+
+/* Form labels */
+label {
+    display: block;
+    margin-top: 16px;
+    margin-bottom: 6px;
+}
+
+/* Style inputs, except checkboxes and hidden inputs */
+input:not([type="checkbox"]):not([type="hidden"]),
+textarea {
+    box-sizing: border-box;
+    display: block;
+    padding: 10px;
+    width: 100%;
+    max-width: 650px;
+    border: 1px solid #8b9dad;
+    border-radius: 4px;
+}
+
+/* Give message and description boxes a minimum height */
+textarea {
+    min-height: 150px;
+}
+
+/* Buttons */
+button {
+    padding: 10px 16px;
+    margin: 12px 0;
+    background: #0077b6;
+    color: white;
+    border: 0;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+/* Tables */
+table {
+    border-collapse: collapse;
+    width: 100%;
+}
+
+/* Table headings and cells */
+th,
+td {
+    padding: 12px;
+    text-align: left;
+    border-bottom: 1px solid #ccd6df;
+}
+
+/* Keep forms inside table cells inline */
+td form {
+    display: inline;
+}
+
+/* Error messages */
+.error {
+    display: block;
+    color: #a01424;
+}
+
+/* Individual contact messages */
+.message {
+    border-bottom: 1px solid #ccd6df;
+    padding: 16px 0;
+}
+
+/* Links */
+a {
+    color: #005b8e;
+}
