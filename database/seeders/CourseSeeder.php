@@ -28,7 +28,7 @@ class CourseSeeder extends Seeder
                 "name" => "Data Communication and Network",
                 "credits" => 3,
                 "prerequisites" => null,
-                "description" => "his introductory course in Data Communications and Networks is designed to
+                "description" => "This introductory course in Data Communications and Networks is designed to
                 give students an understanding of networks and how they can be used in organizations to increase
                 efficiency. It will also introduce IP addressing and subnets and briefly look at security issues
                 in networking."                          

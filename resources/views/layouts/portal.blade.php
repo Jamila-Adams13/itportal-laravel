@@ -18,6 +18,7 @@
                     <li>
                         <a href="{{ route("home") }}" @class(["active" => request()->routeIs("home")])>Home</a>
                     </li>
+                    <li><a href="{{ route('courses.index') }}" @class(['active' => request()->routeIs('courses.*')])>Courses</a></li>
                 </ul>
             </nav>
         </header>

@@ -22,7 +22,8 @@
             we enhance their confidence and problem-solving abilities, effectively preparing them 
             for the workforce.
         </p>
-        <a class="btn" href="{{ url('/courses') }}">View Courses</a>
+        
+        <a class="btn" href="{{ route('courses.index') }}">View Courses</a>
     </div>
     
     <div class="card">
