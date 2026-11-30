@@ -16,12 +16,14 @@
             <nav id ="site-nav" class="nav" aria-label="Main">
                 <ul>
                     <li>
-                        <a href="{{ route("home") }}" @class(["active" => request()->routeIs("home")])>Home</a>
+                         <a href="{{ route("home") }}" @class(["active" => request()->routeIs("home")])>Home</a>
                     </li>
                     <li><a href="{{ route('courses.index') }}"
                            @class(['active' => request()->routeIs('courses.*')])>Courses</a></li>
                     <li><a href="{{ route('staff.index') }}"
                            @class(['active' => request()->routeIs('staff.*')])>Staff Directory</a></li>
+                    <li><a href="{{ route('admission') }}"
+                           @class(['active' => request()->routeIs('admission')])>Admissions</a></li>
                 </ul>
             </nav>
         </header>
@@ -33,7 +35,7 @@
         <footer class="footer">
             <p>&copy; {{ date('Y') }} UCC Department of Information Technology. All rights reserved.</p>
         </footer>
-        
+ 
         <script src="{{ asset('js/app.js') }}" defer></script>
     </body>
 </html>

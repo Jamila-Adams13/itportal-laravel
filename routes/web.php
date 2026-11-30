@@ -9,6 +9,7 @@ use App\Http\Controllers\StaffCOntroller;
 Route::get('/', HomeController::class)->name('home');
 Route::get('/courses', [CourseController::class, 'index'])->name('courses.index');
 Route::get('/courses/{course}', [CourseController::class, 'show'])->name('courses.show');
+Route::view('/admission', 'admission')->name('admission');
 Route::get('/staff', [StaffController::class, 'index'])->name('staff.index');
 
 Route::get('/dashboard', function () {
