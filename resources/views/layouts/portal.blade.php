@@ -15,10 +15,17 @@
             
             <nav id ="site-nav" class="nav" aria-label="Main">
                 <ul>
-                    <li><a href="{{ route('home') }}" @class(["active" => request()->routeIs("home")])>Home</a></li>
-                    <li><a href="{{ route('courses.index') }}" @class(['active' => request()->routeIs('courses.*')])>Courses</a></li>
-                   <li><a href="{{ route('admission') }}" @class(['active' => request()->routeIs('admission')])>Admissions</a></li>
-                    <li><a href="{{ route('social') }}" @class(['active' => request()->routeIs('social')])>Social Media</a></li>
+                    <li>
+                         <a href="{{ route("home") }}" @class(["active" => request()->routeIs("home")])>Home</a>
+                    </li>
+                    <li><a href="{{ route('courses.index') }}"
+                           @class(['active' => request()->routeIs('courses.*')])>Courses</a></li>
+                    <li><a href="{{ route('staff.index') }}"
+                           @class(['active' => request()->routeIs('staff.*')])>Staff Directory</a></li>
+                    <li><a href="{{ route('admission') }}"
+                           @class(['active' => request()->routeIs('admission')])>Admissions</a></li>
+                    <li><a href="{{ route('social') }}" 
+                          @class(['active' => request()->routeIs('social')])>Social Media</a></li>
                 </ul>
             </nav>
         </header>
