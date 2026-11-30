@@ -30,7 +30,7 @@
         <h2>Faculty and Staff</h2>
         <img src="{{ asset('images/staff.jpg') }}" alt="Staff">
         <p>Meet the people who will help you through your learning journey</p>
-        <a class="btn" href="{{ url ('/staff') }}">Meet the Staff</a>        
+        <a class="btn" href="{{ route('staff.index') }}">Meet the Staff</a>        
     </div>
 </section>
 
