@@ -19,6 +19,7 @@
                     <li><a href="{{ route('courses.index') }}" @class(['active' => request()->routeIs('courses.*')])>Courses</a></li>
                    <li><a href="{{ route('admission') }}" @class(['active' => request()->routeIs('admission')])>Admissions</a></li>
                     <li><a href="{{ route('social') }}" @class(['active' => request()->routeIs('social')])>Social Media</a></li>
+                    <li><a href="{{ route('contact.create') }}" @class(['active' => request()->routeIs('contact.*')])>Contact the HOD</a></li>
                 </ul>
             </nav>
         </header>
