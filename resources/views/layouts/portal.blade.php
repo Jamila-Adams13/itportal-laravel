@@ -17,8 +17,8 @@
                 <ul>
                     <li><a href="{{ route('home') }}" class="{{ request()->routeIs('home') ? 'active' : '' }}">Home</a></li>
                     <li><a href="{{ route('courses.index') }}" @class(['active' => request()->routeIs('courses.*')])>Courses</a></li>
-                    <li><a href="{{ route('staff.index') }}" @class(['active' => request()->routeIs('staff.*')])>Staff Directory</a></li>
-                   <li><a href="{{ route('admission') }}" @class(['active' => request()->routeIs('admission')])>Admissions</a></li>
+                    <li><a href="{{ route('staff.index') }}" @class(['active'=> request()-> routeIs('staff.*')])>Staff Directory</a></li>
+                    <li><a href="{{ route('admissions') }}" @class(['active' => request()->routeIs('admissions')])>Admissions</a></li>
                     <li><a href="{{ route('social') }}" @class(['active' => request()->routeIs('social')])>Social Media</a></li>
                     <li><a href="{{ route('contact.create') }}" @class(['active' => request()->routeIs('contact.*')])>Contact the HOD</a></li>
                     <li><a href="{{ route('dashboard') }}">Admin</a></li>
