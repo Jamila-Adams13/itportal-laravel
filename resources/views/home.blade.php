@@ -7,9 +7,9 @@
          alt="IT Banner" width="1400" height="700">
     
     <h1>Welcome to the Department of Technology at the University of the Commonwealth Caribbean</h1>
-    <p>We assist students in developing the knowledge and practical skills necessary 
+    <h3>We assist students in developing the knowledge and practical skills necessary 
         for a successful career in technology.
-    </p>
+    </h3>
 </section>
 
 <section class="courses-staff">
@@ -22,7 +22,7 @@
             we enhance their confidence and problem-solving abilities, effectively preparing them 
             for the workforce.
         </p>
-        
+        <br>
         <a class="btn" href="{{ route('courses.index') }}">View Courses</a>
     </div>
     
@@ -30,6 +30,7 @@
         <h2>Faculty and Staff</h2>
         <img src="{{ asset('images/staff.jpg') }}" alt="Staff">
         <p>Meet the people who will help you through your learning journey</p>
+        <br>
         <a class="btn" href="{{ route('staff.index') }}">Meet the Staff</a>        
     </div>
 </section>
