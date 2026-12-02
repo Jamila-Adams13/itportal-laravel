@@ -5,7 +5,9 @@
         <meta name="viewport" content="width=device-width, initial-scale=1">
         <title>@yield ("title", "Home") | UCC IT Portal</title>
         <link rel="stylesheet" href="{{ asset('css/stylesheet.css') }}">
+          @PwaHead
     </head>
+    
     <body>
         <header class="site-header">
             <div class= "logo">
@@ -22,6 +24,7 @@
                     <li><a href="{{ route('social') }}" @class(['active' => request()->routeIs('social')])>Social Media</a></li>
                     <li><a href="{{ route('contact.create') }}" @class(['active' => request()->routeIs('contact.*')])>Contact the HOD</a></li>
                     <li><a href="{{ route('dashboard') }}">Admin</a></li>
+                </ul>
             </nav>
 
              @php
@@ -61,7 +64,10 @@
         <footer class="footer">
             <p>&copy; {{ date('Y') }} UCC Department of Information Technology. All rights reserved.</p>
         </footer>
-        <a class="email-fab" href="mailto:hod@example.test">Email HOD</a>
+        <a class="email-fab" href="mailto:petermcdon@faculty.uoe.edu.jm">Email HOD</a>
         <script src="{{ asset('js/app.js') }}" defer></script>
+        
+   
+        @RegisterServiceWorkerScript
     </body>
 </html>
