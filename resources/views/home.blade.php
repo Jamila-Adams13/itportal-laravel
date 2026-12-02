@@ -22,6 +22,7 @@
             we enhance their confidence and problem-solving abilities, effectively preparing them 
             for the workforce.
         </p>
+        <br>
         
         <a class="btn" href="{{ route('courses.index') }}">View Courses</a>
     </div>
@@ -30,6 +31,7 @@
         <h2>Faculty and Staff</h2>
         <img src="{{ asset('images/staff.jpg') }}" alt="Staff">
         <p>Meet the people who will help you through your learning journey</p>
+        <br>
         <a class="btn" href="{{ route('staff.index') }}">Meet the Staff</a>        
     </div>
 </section>

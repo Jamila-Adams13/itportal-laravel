@@ -2,54 +2,49 @@
 
 return [
 
-    /*
-    |--------------------------------------------------------------------------
-    | Would you like the install button to appear on all pages?
-      Set true/false
-    |--------------------------------------------------------------------------
-    */
-
+    // Display the PWA installation button.
     'install-button' => true,
 
-    /*
-    |--------------------------------------------------------------------------
-    | PWA Manifest Configuration
-    |--------------------------------------------------------------------------
-    |  php artisan erag:update-manifest
-    */
-
+    // PWA manifest configuration.
     'manifest' => [
-        'name' => 'Laravel PWA',
-        'short_name' => 'LPT',
-        'background_color' => '#6777ef',
-        'display' => 'fullscreen',
-        'description' => 'A Progressive Web Application setup for Laravel projects.',
-        'theme_color' => '#6777ef',
+
+        // Application name.
+        'name' => 'UCC IT Portal',
+
+        // Short application name.
+        'short_name' => 'IT Portal',
+
+        // Background colour.
+        'background_color' => '#08083B',
+
+        // Open as a standalone application.
+        'display' => 'standalone',
+
+        // Application description.
+        'description' => 'UCC Department of Information Technology Portal.',
+
+        // Application theme colour.
+        'theme_color' => '#08083B',
+
+        // Application icons stored in public/images.
         'icons' => [
             [
-                'src' => 'logo.png',
+                'src' => 'images/it-portal-pwa-192.png',
+                'sizes' => '192x192',
+                'type' => 'image/png',
+            ],
+            [
+                'src' => 'images/it-portal-pwa-512.png',
                 'sizes' => '512x512',
                 'type' => 'image/png',
             ],
         ],
     ],
 
-    /*
-    |--------------------------------------------------------------------------
-    | Debug Configuration
-    |--------------------------------------------------------------------------
-    | Toggles the application's debug mode based on the environment variable
-    */
-
+    // Enable debugging based on the environment settings.
     'debug' => env('APP_DEBUG', false),
 
-    /*
-    |--------------------------------------------------------------------------
-    | Livewire Integration
-    |--------------------------------------------------------------------------
-    | Set to true if you're using Livewire in your application to enable
-    | Livewire-specific PWA optimizations or features.
-    */
-
+    // Livewire integration is not required.
     'livewire-app' => false,
+
 ];
