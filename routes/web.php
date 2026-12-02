@@ -7,7 +7,6 @@ use App\Http\Controllers\CourseController;
 use App\Http\Controllers\StaffController;
 use App\Http\Controllers\AdmissionController;
 use App\Http\Controllers\ContactController;
-use App\Http\Controllers\StaffController;
 use App\Http\Controllers\AdminDashboardController;
 use App\Http\Controllers\Admin\CourseController as AdminCourseController;
 use App\Http\Controllers\Admin\StaffController as AdminStaffController;

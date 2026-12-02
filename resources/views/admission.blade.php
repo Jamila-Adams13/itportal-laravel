@@ -7,7 +7,7 @@
 {{-- Start the content that the layout places inside <main>. --}}
 @section('content')
     <section>
-        <div class = undergrad-card>
+        <div class = "undergrad-card">
             <h2>ENTRY REQUIREMENTS FOR JAMAICAN STUDENTS</h2>
             <p>To be unconditionally admitted into UCC undergraduate programmes,
                 applicants must possess a minimum of <strong>five (5) subjects at the GCE or
@@ -25,6 +25,7 @@
                 experience. Academic qualifications, résumé, job letter, and three
                 professional references are required.
             </p>
+            <br>
             </div>
             <a href ="<?php $site="https://www.ucc.edu.jm/apply/"; echo $site; ?>" target="_blank"
                rel="noopener" class ="btn" role = "button"><strong>Apply now</strong> 

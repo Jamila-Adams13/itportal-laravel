@@ -4,7 +4,7 @@
 
     <h1>{{ $course->cde }} &ndash; {{ $course->name }}</h1>
     <section class="container-narrow">
-        <div class="undergrad-cardS">
+        <div class="undergrad-cards">
             <table>
                 <thead>
                     <tr>
